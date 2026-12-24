@@ -13,7 +13,7 @@ Run `pigeon --version`. If it answers, use the CLI and skip this section. If it 
 
 > How should I get market data?
 >
-> 1. **With the pigeon CLI (recommended).** A free, open-source Python tool: https://github.com/beistroff/marketpigeon. One command gives me the trend, RSI, averages, support levels, funding, Fear & Greed and fresh headlines, already calculated. That is more exact than my own arithmetic and uses far fewer tokens. No account or key needed.
+> 1. **With the pigeon CLI (recommended).** A free Python tool, its code public on GitHub: https://github.com/beistroff/marketpigeon. One command gives me the trend, RSI, averages, support levels, funding, Fear & Greed and fresh headlines, already calculated. That is more exact than my own arithmetic and uses far fewer tokens. No account or key needed.
 > 2. **I look it up myself.** Nothing to install. I read public prices and news, so I see less and use more tokens.
 
 **Option 1**, one step at a time. Show each install command and run it after a yes; if you cannot run commands, give it to the user and wait for the output.
@@ -42,7 +42,7 @@ With the CLI, for every question about a coin:
 3. Open a headline's `url` when it could change the call.
 4. Those headlines cover the last 24 hours. `pigeon news alert` checks the last 2 hours for major events and shows each one once, so an empty answer is not proof of calm. For older news, use `pigeon news long SOL` (the coin, 14 days) and `pigeon news world` (3 days) with a NewsAPI key, or search the web, or ask for the user's own source; if none is possible, say so.
 
-`missing` names sources that gave nothing; `cmc_global` is normal there without a CoinMarketCap key. Without that key `coin_news_fresh` finds most coins by ticker only ("SOL", not "Solana"), so an empty list can miss news. `coin_news` (most read, 14 days) is null without a NewsAPI key: that source is off. A `price` of null means the coin was not found: say so. `market scan`, `market overview`, `market brief` and `paper buy` need the CoinMarketCap key, and `watch` and `predict` need a database: use them only if the user has set them up.
+`missing` names sources that gave nothing; `cmc_global` is normal there without a CoinMarketCap key. Without that key `coin_news_fresh` finds about 30 large coins by name too, the others by ticker only ("AVAX", not "Avalanche"), so an empty list can miss news. `coin_news` (most read, 14 days) is null without a NewsAPI key: that source is off. A `price` of null means the coin was not found: say so. `market scan`, `market overview`, `market brief` and `paper buy` need the CoinMarketCap key, and `watch` and `predict` need a database: use them only if the user has set them up.
 
 Before a buy call, run `pigeon portfolio summary --format telegram` and read `~/sentinel/lessons_learned.md` if it exists. With no portfolio saved, give the size in % of cash and carry on.
 
