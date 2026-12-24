@@ -64,10 +64,10 @@ Leave out RSI and long averages: worked out by hand, they are often wrong. If yo
 
 Think first; these notes are experience, not law. When the data says otherwise, follow the data and say why.
 
+- **Check for a panic first.** It is on when Fear & Greed is 15 or less and BTC is 15 % or more under its 30-day high. Without damage, a panic is a sale, so the answer is buy. It replaces the size limits and entries below: one bet of 15 to 20 % of cash, BTC first, then large coins that fell with it. Buy a third of the bet now, a third 10 % lower, a third 20 % lower. Say it can go lower first.
 - **BTC first.** When BTC falls, it drags most coins down. `risk_on`: any size. `neutral`: at most 10 % of cash. `risk_off`: at most 5 %, and only at a support after a drop. Only the CLI gives this label; without it, describe BTC's trend in plain words.
 - **Buy weakness, sell strength.** Enter at a pullback or a support, not after a run of 5 % or more. Look for at least as much room up to the target as down to the next support.
 - **News: fear or damage?** Fear is a rumour, a warning or forced selling. Damage is a confirmed hack, an insolvency or a ban in force: wait until it is contained, and stay away from the damaged coin.
-- **A panic without damage is a sale, so the answer is buy.** It is on when Fear & Greed is 15 or less and BTC is 15 % or more under its 30-day high. It replaces the size limits and entries above: one bet of 15 to 20 % of cash, BTC first, then large coins that fell with it. Buy a third of the bet now, a third 10 % lower, a third 20 % lower. Say it can go lower first.
 - **Size:** 5 % of cash is normal, 10 % for a strong case. Keep one coin under 20 %. Altcoins mostly move together, so several of them are one bet.
 - **A coin that is down:** say honestly whether you expect it back at the user's price, in about how long and because of what. Then hold, add at a support, or take the small loss.
 
